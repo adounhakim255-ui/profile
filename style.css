@@ -1,0 +1,44 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 300;
+}
+
+h1 {
+  color: rgb(20, 0, 0);
+  font-size: 30px;
+}
+
+img {
+  border-radius: 50%;
+  width: 100px;
+}
+
+div {
+  border-radius: 10px;
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: 5px 5px lightslategrey;
+  width: 750px;
+}
+
+.card-white {
+  background: white;
+  padding: 30px;
+  border: 1px solid lightgrey;
+}
+.text-center {
+  text-align: center;
+}
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.list-line > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+ul {
+  list-style-type: none;
+}
